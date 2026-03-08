@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giveaway Robux & Snapchat+</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎁 Giveaway</h1>
+            <div class="tabs">
+                <button class="tab-btn active" data-type="roblox">Roblox</button>
+                <button class="tab-btn" data-type="snapchat">Snapchat+</button>
+            </div>
+        </header>
+
+        <main>
+            <div id="form-step" class="step">
+                <div class="box">
+                    <h2 id="step-title">Entrez vos informations</h2>
+                    <form id="main-form">
+                        <div class="input-group">
+                            <label id="pseudo-label" for="pseudo">Pseudo Roblox</label>
+                            <input type="text" id="pseudo" name="pseudo" placeholder="Votre pseudo" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="phone">Numéro de téléphone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+33 6 12 34 56 78" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Vérifier mon numéro</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="code-step" class="step hidden">
+                <div class="box">
+                    <h2>Code de vérification</h2>
+                    <p class="info-text">Un code à 4 chiffres a été envoyé sur votre téléphone. Entrez-le ci-dessous.</p>
+                    <form id="code-form">
+                        <div class="input-group">
+                            <label for="code">Code à 4 chiffres</label>
+                            <input type="text" id="code" name="code" placeholder="1234" maxlength="4" pattern="\d{4}" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Valider</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
